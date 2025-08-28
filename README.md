@@ -1,2 +1,3 @@
 # Live-Counter-1
-<img width="606" height="60" alt="Screenshot 2024-08-27 224734" src="https://github.com/user-attachments/assets/ce1167ee-26ea-48ee-9d8f-ddb932e38c4c" />
+
+<img width="938" height="614" alt="Screenshot 2025-08-27 110300" src="https://github.com/user-attachments/assets/5f3ca408-bd22-4dc8-b963-6de4399276c7" />
